@@ -1,5 +1,7 @@
 # mpptOS
 
+[Guia de leitura, infográfico e cuidados](GUIA.md)
+
 Registo inicial de um projeto de sistema criado por MPPT24. Este repositório reúne a apresentação original e notas de desenvolvimento.
 
 - [Página indicada no registo original](https://mppt24.github.io/mpptOS)
