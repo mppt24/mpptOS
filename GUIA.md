@@ -1,5 +1,7 @@
 # Guia de mpptOS
 
+[Arquivo visual com legendas](docs/arquivo-visual.md)
+
 **Estado:** Registo inicial.
 
 Registo inicial de um projeto anterior do MPPT24.
